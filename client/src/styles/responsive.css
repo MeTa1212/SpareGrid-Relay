@@ -1,0 +1,146 @@
+@media (max-width: 1350px) {
+  .metric aside {
+    display: none;
+  }
+  .body {
+    padding: 24px;
+  }
+  .metrics {
+    gap: 12px;
+  }
+  .metric {
+    padding: 15px;
+  }
+}
+@media (max-width: 1140px) {
+  nav {
+    transform: translateX(-100%);
+  }
+  .show nav {
+    transform: none;
+  }
+  .show .shade {
+    display: block;
+    z-index: 1100;
+  }
+  .shell main {
+    margin: 0;
+  }
+  .menu {
+    display: flex;
+    padding: 6px;
+  }
+  .top > .desktop:first-of-type {
+    display: none;
+  }
+}
+@media (max-width: 880px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .heading {
+    gap: 18px;
+  }
+  .desktop {
+    display: none;
+  }
+  .metric aside {
+    display: block;
+  }
+}
+@media (max-width: 620px) {
+  .body {
+    padding: 18px 13px;
+    gap: 16px;
+  }
+  .top {
+    padding: 0 14px;
+    gap: 10px;
+    height: 58px;
+  }
+  .live {
+    font-size: 10px;
+    padding-right: 10px;
+  }
+  .metric aside {
+    display: none;
+  }
+  .metric div {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .metric span {
+    width: 25px;
+    height: 25px;
+  }
+  .metric {
+    padding: 11px;
+  }
+  .metric strong {
+    font-size: 23px;
+  }
+  .metric p {
+    font-size: 11px;
+  }
+  .metrics {
+    gap: 9px;
+  }
+  .heading button {
+    padding: 10px 8px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .heading > div {
+    flex-wrap: wrap;
+  }
+  .heading p {
+    font-size: 12px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 15px;
+  }
+  header,
+  footer,
+  article {
+    padding: 15px;
+  }
+  footer {
+    font-size: 10px;
+    gap: 9px;
+  }
+  .feed {
+    height: auto;
+    max-height: 380px;
+  }
+  header > div {
+    min-width: 0;
+  }
+  .line {
+    font-size: 12px;
+  }
+  .link {
+    font-size: 12px;
+  }
+  .dialog {
+    padding: 18px;
+  }
+  th,
+  td {
+    padding: 11px;
+  }
+  .heading .primary:first-child {
+    background: white;
+    border-color: var(--border);
+    color: #243635;
+  }
+  .heading .emergency:first-child {
+    background: #d94736;
+    color: white;
+  }
+}

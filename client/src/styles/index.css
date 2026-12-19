@@ -1,0 +1,9 @@
+@import "./font.css";
+@import "tailwindcss" source("../");
+@import "./base.css";
+@import "./dashboard.css";
+@import "./forms.css";
+@import "./responsive.css";
+@import "./workspace.css";
+
+@import "./operations.css";

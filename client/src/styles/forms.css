@@ -1,0 +1,110 @@
+.login,
+.overlay,
+.shade {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+}
+.login form {
+  padding: 30px;
+  width: min(420px, 94vw);
+}
+.login h1 {
+  font-size: 22px;
+}
+.login small,
+.login .logo {
+  margin: 0;
+  padding: 0;
+}
+.overlay,
+.shade {
+  position: fixed;
+  inset: 0;
+  background: #10232966;
+  z-index: 1500;
+}
+.dialog {
+  padding: 25px;
+  width: min(480px, 94vw);
+  max-height: 92dvh;
+  overflow: auto;
+}
+.dialog header {
+  min-height: 0;
+  padding: 0;
+}
+.dialog header button {
+  padding: 6px;
+}
+form,
+label,
+.dialog,
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+label {
+  gap: 7px;
+  font-weight: 530;
+  font-size: 13px;
+}
+input,
+select {
+  background: white;
+  border: 1px solid #d6dede;
+  padding: 10px;
+  border-radius: 7px;
+  min-width: 0;
+  max-width: 100%;
+  outline-color: var(--green);
+  font: inherit;
+}
+input[type="checkbox"] {
+  accent-color: var(--green);
+}
+label:has(input[type="checkbox"]) {
+  flex-direction: row;
+  align-items: center;
+}
+.checks {
+  overflow: auto;
+  max-height: 185px;
+  gap: 12px;
+}
+.option {
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+}
+.search {
+  position: relative;
+}
+.search svg {
+  position: absolute;
+  left: 10px;
+  top: 11px;
+  color: var(--muted);
+}
+.search input {
+  padding-left: 34px;
+  width: 100%;
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #143931;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  z-index: 2000;
+}
+[role="alert"] {
+  color: #b22;
+}
+.menu,
+.shade {
+  display: none;
+}

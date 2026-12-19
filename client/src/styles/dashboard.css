@@ -1,0 +1,172 @@
+.metrics,
+.split,
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.metric {
+  padding: 18px 20px;
+  position: relative;
+}
+.metric div {
+  color: #536066;
+  font-size: 13px;
+  font-weight: 545;
+}
+.metric span {
+  width: 32px;
+  height: 32px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, white);
+}
+.metric strong {
+  font-size: 29px;
+  letter-spacing: -1.2px;
+  font-weight: 670;
+  display: block;
+  margin: 12px 0 5px;
+}
+.metric p {
+  font-size: 12px;
+}
+.metric aside {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+}
+.split {
+  grid-template-columns: minmax(0, 1.45fr) minmax(360px, 1fr);
+  gap: 22px;
+}
+header {
+  min-height: 61px;
+  padding: 15px 21px;
+}
+footer {
+  padding: 14px 20px;
+  gap: 22px;
+  font-size: 12px;
+}
+.leaflet-tile-pane {
+  filter: saturate(0.55);
+}
+.leaflet-container {
+  border-block: 1px solid var(--border);
+  background: #e8efed;
+  z-index: 0;
+}
+.pin {
+  width: 32px;
+  height: 32px;
+  background: #008764;
+  border: 2px solid white;
+  box-shadow: 0 2px 7px #18342944;
+  border-radius: 50%;
+  padding: 5px;
+}
+.pin svg {
+  stroke: white;
+  stroke-width: 2;
+  fill: none;
+}
+.dark {
+  background: #253637;
+}
+.leaflet-tooltip {
+  font: 600 11px "Inter Variable";
+  box-shadow: 0 1px 5px #15232524;
+  border: none;
+  border-radius: 5px;
+}
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+  gap: 0;
+}
+.feed {
+  height: 310px;
+  overflow: auto;
+}
+article {
+  padding: 23px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.feed article:only-child {
+  min-height: 100%;
+  justify-content: space-around;
+}
+.warn {
+  width: 41px;
+  height: 41px;
+  background: #fff0e9;
+  color: #d74926;
+}
+.warn svg.lucide {
+  width: 21px;
+  height: 21px;
+}
+article p {
+  margin-top: 4px;
+}
+.line b {
+  color: #273539;
+  font-weight: 570;
+  text-align: right;
+}
+.badge {
+  width: fit-content;
+  color: #03795b;
+  background: #e5f7ef;
+  font-size: 12px;
+  font-weight: 560;
+  padding: 5px 9px;
+  border-radius: 20px;
+  gap: 6px;
+}
+.badge i {
+  background: currentColor;
+  width: 6px;
+  height: 6px;
+}
+.red {
+  background: #ffebe7;
+  color: #c13d2b;
+}
+.amber {
+  background: #fff4d6;
+  color: #956805;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  white-space: nowrap;
+  text-align: left;
+  font-size: 13px;
+  color: #465358;
+}
+th,
+td {
+  border-top: 1px solid #e9eded;
+  padding: 13px 21px;
+}
+th {
+  font-size: 12px;
+  font-weight: 540;
+  background: #f8fafa;
+  color: #667278;
+}
+td b {
+  color: #263538;
+  font-weight: 580;
+}
+td button {
+  padding: 7px 9px;
+}
+tr:hover {
+  background: #fbfcfc;
+}
