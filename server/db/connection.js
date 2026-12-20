@@ -4,6 +4,9 @@ import pg from "pg";
 import fs from "node:fs";
 import crypto from "node:crypto";
 const env = process.env;
+if (env.RAILWAY_ENVIRONMENT_ID && (!env.DATABASE_URL || !env.JWT_SECRET)) {
+  throw Error("Set DATABASE_URL and JWT_SECRET before starting on Railway.");
+}
 fs.mkdirSync(".local", { recursive: true });
 export const random = () => crypto.randomBytes(32).toString("hex");
 function key(path) {
